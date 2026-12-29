@@ -9,7 +9,7 @@ parent: Home
 
 * Horizon Reports uses a new bundler for creating client side browser packages. This should result in fewer files needing to be deployed to the web application folder. 
 
-* There's a new Test button for email settings that allows you to validate the settings directly from Studio.
+* There's a new Test button for [email settings]({% link _docs/studio/configuration/configuration-settings.md %}) that allows you to validate the settings directly from Studio.
 
 * The email password in email settings is now masked. 
 
@@ -17,7 +17,7 @@ parent: Home
 
 * In a project with tenant support turned on, any users that are not a member of a tenant are now forced to use the default/Studio database connection if there's no Default connection string defined. 
 
-* When choosing fields for a join, the list is now sorted and displays both name and caption. 
+* When choosing fields for a [join]({% link _docs/studio/datadictionary/creating-a-relation.md %}), the list is now sorted and displays both name and caption. 
 
 ## Bug Fixes
 
